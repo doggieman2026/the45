@@ -1,0 +1,216 @@
+{
+  "fund_id": "berkshire",
+  "filing_date": "2026-11-16",
+  "holdings": [
+    {
+      "name_of_issuer": "ALLY FINL INC",
+      "title_of_class": "COM",
+      "cusip": "02005N100",
+      "value_usd": 1015740001,
+      "shares": 27000000
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "CAP STK CL C",
+      "cusip": "02079K107",
+      "value_usd": 9264186660,
+      "shares": 27188433
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "CAP STK CL A",
+      "cusip": "02079K305",
+      "value_usd": 27110464741,
+      "shares": 78791167
+    },
+    {
+      "name_of_issuer": "AMERICAN EXPRESS CO",
+      "title_of_class": "COM",
+      "cusip": "025816109",
+      "value_usd": 46104813870,
+      "shares": 151610700
+    },
+    {
+      "name_of_issuer": "APPLE INC",
+      "title_of_class": "COM",
+      "cusip": "037833100",
+      "value_usd": 75901188420,
+      "shares": 227917808
+    },
+    {
+      "name_of_issuer": "BANK OF AMER CORP",
+      "title_of_class": "COM",
+      "cusip": "060505104",
+      "value_usd": 24812509222,
+      "shares": 455860908
+    },
+    {
+      "name_of_issuer": "CAPITAL ONE FINL CORP",
+      "title_of_class": "COM",
+      "cusip": "14040H105",
+      "value_usd": 222030500,
+      "shares": 1150000
+    },
+    {
+      "name_of_issuer": "CHEVRON CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "166764100",
+      "value_usd": 17230393553,
+      "shares": 84375856
+    },
+    {
+      "name_of_issuer": "COCA COLA CO",
+      "title_of_class": "COM",
+      "cusip": "191216100",
+      "value_usd": 34432000000,
+      "shares": 400000000
+    },
+    {
+      "name_of_issuer": "D R HORTON INC",
+      "title_of_class": "COM",
+      "cusip": "23331A109",
+      "value_usd": 487021,
+      "shares": 3564
+    },
+    {
+      "name_of_issuer": "DAVITA INC",
+      "title_of_class": "COM",
+      "cusip": "23918K108",
+      "value_usd": 5019719296,
+      "shares": 28697229
+    },
+    {
+      "name_of_issuer": "DELTA AIR LINES INC",
+      "title_of_class": "COM NEW",
+      "cusip": "247361702",
+      "value_usd": 5378997000,
+      "shares": 64450000
+    },
+    {
+      "name_of_issuer": "JEFFERIES FINANCIAL GROUP IN",
+      "title_of_class": "COM",
+      "cusip": "47233W109",
+      "value_usd": 19826607,
+      "shares": 433558
+    },
+    {
+      "name_of_issuer": "KRAFT HEINZ CO",
+      "title_of_class": "COM",
+      "cusip": "500754106",
+      "value_usd": 7398423065,
+      "shares": 325634818
+    },
+    {
+      "name_of_issuer": "KROGER CO",
+      "title_of_class": "COM",
+      "cusip": "501044101",
+      "value_usd": 2051700000,
+      "shares": 35000000
+    },
+    {
+      "name_of_issuer": "LENNAR CORP",
+      "title_of_class": "CL A",
+      "cusip": "526057104",
+      "value_usd": 2124149633,
+      "shares": 26034436
+    },
+    {
+      "name_of_issuer": "LENNAR CORP",
+      "title_of_class": "CL B",
+      "cusip": "526057302",
+      "value_usd": 44234470,
+      "shares": 553000
+    },
+    {
+      "name_of_issuer": "LIBERTY LIVE HOLDINGS INC",
+      "title_of_class": "COM SER A",
+      "cusip": "530909100",
+      "value_usd": 471930689,
+      "shares": 4986588
+    },
+    {
+      "name_of_issuer": "LIBERTY LIVE HOLDINGS INC",
+      "title_of_class": "COM SHS SER C",
+      "cusip": "530909308",
+      "value_usd": 1029599657,
+      "shares": 10587143
+    },
+    {
+      "name_of_issuer": "LOUISIANA PAC CORP",
+      "title_of_class": "COM",
+      "cusip": "546347105",
+      "value_usd": 365662388,
+      "shares": 5664793
+    },
+    {
+      "name_of_issuer": "MACYS INC",
+      "title_of_class": "COM",
+      "cusip": "55616P104",
+      "value_usd": 171658476,
+      "shares": 7538800
+    },
+    {
+      "name_of_issuer": "MOODYS CORP",
+      "title_of_class": "COM",
+      "cusip": "615369105",
+      "value_usd": 11203286284,
+      "shares": 24669778
+    },
+    {
+      "name_of_issuer": "NVR INC",
+      "title_of_class": "COM",
+      "cusip": "62944T105",
+      "value_usd": 68387582,
+      "shares": 11112
+    },
+    {
+      "name_of_issuer": "NEW YORK TIMES CO MTN BE",
+      "title_of_class": "CL A",
+      "cusip": "650111107",
+      "value_usd": 1000090000,
+      "shares": 15700000
+    },
+    {
+      "name_of_issuer": "NUCOR CORP",
+      "title_of_class": "COM",
+      "cusip": "670346105",
+      "value_usd": 369506390,
+      "shares": 1580776
+    },
+    {
+      "name_of_issuer": "OCCIDENTAL PETE CORP",
+      "title_of_class": "COM",
+      "cusip": "674599105",
+      "value_usd": 14656559963,
+      "shares": 264941431
+    },
+    {
+      "name_of_issuer": "SIRIUSXM HOLDINGS INC",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "829933100",
+      "value_usd": 3230008188,
+      "shares": 124807117
+    },
+    {
+      "name_of_issuer": "VERISIGN INC",
+      "title_of_class": "COM",
+      "cusip": "92343E102",
+      "value_usd": 1670101573,
+      "shares": 5922136
+    },
+    {
+      "name_of_issuer": "CHUBB LIMITED",
+      "title_of_class": "COM",
+      "cusip": "H1467J104",
+      "value_usd": 11139546771,
+      "shares": 34249183
+    },
+    {
+      "name_of_issuer": "BENDING SPOONS SPA",
+      "title_of_class": "COM SHS",
+      "cusip": "T19377109",
+      "value_usd": 689379305,
+      "shares": 20689655
+    }
+  ]
+}

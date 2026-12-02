@@ -1,0 +1,2974 @@
+{
+  "fund_id": "capitalgroup",
+  "filing_date": "2026-11-12",
+  "holdings": [
+    {
+      "name_of_issuer": "AAR CORP",
+      "title_of_class": "COM",
+      "cusip": "000361105",
+      "value_usd": 140265532,
+      "shares": 1382335
+    },
+    {
+      "name_of_issuer": "ADMA BIOLOGICS INC",
+      "title_of_class": "COM",
+      "cusip": "000899104",
+      "value_usd": 87752520,
+      "shares": 8749005
+    },
+    {
+      "name_of_issuer": "API GROUP CORP",
+      "title_of_class": "COM STK",
+      "cusip": "00187Y100",
+      "value_usd": 539555355,
+      "shares": 13978118
+    },
+    {
+      "name_of_issuer": "AT&T INC",
+      "title_of_class": "COM",
+      "cusip": "00206R102",
+      "value_usd": 1097370138,
+      "shares": 44974186
+    },
+    {
+      "name_of_issuer": "ABBOTT LABORATORIES",
+      "title_of_class": "COM",
+      "cusip": "002824100",
+      "value_usd": 4445523747,
+      "shares": 44980846
+    },
+    {
+      "name_of_issuer": "ABBVIE INC",
+      "title_of_class": "COM",
+      "cusip": "00287Y109",
+      "value_usd": 8139628876,
+      "shares": 31115872
+    },
+    {
+      "name_of_issuer": "ADDUS HOMECARE CORP",
+      "title_of_class": "COM",
+      "cusip": "006739106",
+      "value_usd": 153497723,
+      "shares": 1388617
+    },
+    {
+      "name_of_issuer": "ADEIA INC",
+      "title_of_class": "COM",
+      "cusip": "00676P107",
+      "value_usd": 26693146,
+      "shares": 1042701
+    },
+    {
+      "name_of_issuer": "AFFIRM HLDGS INC",
+      "title_of_class": "COM CL A",
+      "cusip": "00827B106",
+      "value_usd": 1806540311,
+      "shares": 26094702
+    },
+    {
+      "name_of_issuer": "AGNICO EAGLE MINES LTD",
+      "title_of_class": "COM",
+      "cusip": "008474108",
+      "value_usd": 190051497,
+      "shares": 1037881
+    },
+    {
+      "name_of_issuer": "AGILYSYS INC",
+      "title_of_class": "COM",
+      "cusip": "00847J105",
+      "value_usd": 34610573,
+      "shares": 356516
+    },
+    {
+      "name_of_issuer": "AIR PRODUCTS AND CHEMICALS I",
+      "title_of_class": "COM",
+      "cusip": "009158106",
+      "value_usd": 3013260141,
+      "shares": 10830094
+    },
+    {
+      "name_of_issuer": "ALIGNMENT HEALTHCARE INC",
+      "title_of_class": "COM",
+      "cusip": "01625V104",
+      "value_usd": 46836107,
+      "shares": 5739719
+    },
+    {
+      "name_of_issuer": "ATI INC",
+      "title_of_class": "COM",
+      "cusip": "01741R102",
+      "value_usd": 914762980,
+      "shares": 4829897
+    },
+    {
+      "name_of_issuer": "ALLEGRO MICROSYSTEMS INC",
+      "title_of_class": "COM",
+      "cusip": "01749D105",
+      "value_usd": 396046455,
+      "shares": 10895363
+    },
+    {
+      "name_of_issuer": "ALNYLAM PHARMACEUTICALS INC",
+      "title_of_class": "COM",
+      "cusip": "02043Q107",
+      "value_usd": 2699693953,
+      "shares": 10940905
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "CAP STK CL C",
+      "cusip": "02079K107",
+      "value_usd": 13279551083,
+      "shares": 38975538
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "CAP STK CL A",
+      "cusip": "02079K305",
+      "value_usd": 20956068621,
+      "shares": 60904898
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "DEP SHS RP1/20 A",
+      "cusip": "02079K404",
+      "value_usd": 1021132026,
+      "shares": 20805461
+    },
+    {
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "DEP SHS RP1/20 B",
+      "cusip": "02079K602",
+      "value_usd": 913971911,
+      "shares": 18848668
+    },
+    {
+      "name_of_issuer": "ALTRIA GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "02209S103",
+      "value_usd": 3931821102,
+      "shares": 58387121
+    },
+    {
+      "name_of_issuer": "AMAZON COM INC",
+      "title_of_class": "COM",
+      "cusip": "023135106",
+      "value_usd": 29405254624,
+      "shares": 118025969
+    },
+    {
+      "name_of_issuer": "AMERICAN ELEC PWR CO INC",
+      "title_of_class": "COM",
+      "cusip": "025537101",
+      "value_usd": 179468389,
+      "shares": 1512714
+    },
+    {
+      "name_of_issuer": "AMERICAN INTL GROUP INC",
+      "title_of_class": "COM NEW",
+      "cusip": "026874784",
+      "value_usd": 338405601,
+      "shares": 4547240
+    },
+    {
+      "name_of_issuer": "AMERICAN TOWER CORP",
+      "title_of_class": "COM",
+      "cusip": "03027X100",
+      "value_usd": 364894311,
+      "shares": 2229179
+    },
+    {
+      "name_of_issuer": "CENCORA INC",
+      "title_of_class": "COM",
+      "cusip": "03073E105",
+      "value_usd": 595841922,
+      "shares": 1984486
+    },
+    {
+      "name_of_issuer": "AMGEN INC",
+      "title_of_class": "COM",
+      "cusip": "031162100",
+      "value_usd": 2449541260,
+      "shares": 5811341
+    },
+    {
+      "name_of_issuer": "AMPHENOL CORP",
+      "title_of_class": "CL A",
+      "cusip": "032095101",
+      "value_usd": 5345547853,
+      "shares": 63410904
+    },
+    {
+      "name_of_issuer": "APOLLO GLOBAL MGMT INC",
+      "title_of_class": "COM",
+      "cusip": "03769M106",
+      "value_usd": 1793473897,
+      "shares": 15452635
+    },
+    {
+      "name_of_issuer": "APPLE INC",
+      "title_of_class": "COM",
+      "cusip": "037833100",
+      "value_usd": 16513760871,
+      "shares": 49589639
+    },
+    {
+      "name_of_issuer": "APPLIED INDL TECHNOLOGIES IN",
+      "title_of_class": "COM",
+      "cusip": "03820C105",
+      "value_usd": 152912548,
+      "shares": 460178
+    },
+    {
+      "name_of_issuer": "APPLIED MATLS INC",
+      "title_of_class": "COM",
+      "cusip": "038222105",
+      "value_usd": 8076811504,
+      "shares": 15794125
+    },
+    {
+      "name_of_issuer": "APPLOVIN CORP",
+      "title_of_class": "COM CL A",
+      "cusip": "03831W108",
+      "value_usd": 462436091,
+      "shares": 1592101
+    },
+    {
+      "name_of_issuer": "ARCELORMITTAL SA LUXEMBOURG",
+      "title_of_class": "NY REGISTRY SH",
+      "cusip": "03938L203",
+      "value_usd": 3601658,
+      "shares": 52997
+    },
+    {
+      "name_of_issuer": "ARGENX SE",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "04016X101",
+      "value_usd": 3445831,
+      "shares": 3550
+    },
+    {
+      "name_of_issuer": "ARISTA NETWORKS INC",
+      "title_of_class": "COM SHS",
+      "cusip": "040413205",
+      "value_usd": 4305301083,
+      "shares": 21147162
+    },
+    {
+      "name_of_issuer": "ARM HOLDINGS PLC",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "042068205",
+      "value_usd": 938641528,
+      "shares": 3240443
+    },
+    {
+      "name_of_issuer": "ARROW ELECTRS INC",
+      "title_of_class": "COM",
+      "cusip": "042735100",
+      "value_usd": 1144988,
+      "shares": 5044
+    },
+    {
+      "name_of_issuer": "ARXIS INC",
+      "title_of_class": "CL A COM",
+      "cusip": "04339D105",
+      "value_usd": 177428142,
+      "shares": 3592390
+    },
+    {
+      "name_of_issuer": "ASSURANT INC",
+      "title_of_class": "COM",
+      "cusip": "04621X108",
+      "value_usd": 2508520,
+      "shares": 9520
+    },
+    {
+      "name_of_issuer": "ATMOS ENERGY CORP",
+      "title_of_class": "COM",
+      "cusip": "049560105",
+      "value_usd": 224090121,
+      "shares": 1432434
+    },
+    {
+      "name_of_issuer": "AURORA INNOVATION INC",
+      "title_of_class": "CLASS A COM",
+      "cusip": "051774107",
+      "value_usd": 461097529,
+      "shares": 83233110
+    },
+    {
+      "name_of_issuer": "AUTOMATIC DATA PROCESSING IN",
+      "title_of_class": "COM",
+      "cusip": "053015103",
+      "value_usd": 1787367389,
+      "shares": 6926141
+    },
+    {
+      "name_of_issuer": "BWX TECHNOLOGIES INC",
+      "title_of_class": "COM",
+      "cusip": "05605H100",
+      "value_usd": 35245579,
+      "shares": 257267
+    },
+    {
+      "name_of_issuer": "BAKER HUGHES COMPANY",
+      "title_of_class": "CL A",
+      "cusip": "05722G100",
+      "value_usd": 1297736931,
+      "shares": 23638093
+    },
+    {
+      "name_of_issuer": "BANCO BILBAO VIZCAYA ARGENTA",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "05946K101",
+      "value_usd": 11892207,
+      "shares": 421769
+    },
+    {
+      "name_of_issuer": "BANCO SANTANDER SA",
+      "title_of_class": "ADR",
+      "cusip": "05964H105",
+      "value_usd": 2772522,
+      "shares": 195387
+    },
+    {
+      "name_of_issuer": "BANK OF AMER CORP",
+      "title_of_class": "COM",
+      "cusip": "060505104",
+      "value_usd": 133369883,
+      "shares": 2450301
+    },
+    {
+      "name_of_issuer": "BERKSHIRE HATHAWAY INC DEL",
+      "title_of_class": "CL B NEW",
+      "cusip": "084670702",
+      "value_usd": 600822610,
+      "shares": 1206592
+    },
+    {
+      "name_of_issuer": "BIO RAD LABS INC",
+      "title_of_class": "CL A",
+      "cusip": "090572207",
+      "value_usd": 225207321,
+      "shares": 596244
+    },
+    {
+      "name_of_issuer": "BIOMARIN PHARMACEUTICAL INC",
+      "title_of_class": "COM",
+      "cusip": "09061G101",
+      "value_usd": 213520800,
+      "shares": 3558680
+    },
+    {
+      "name_of_issuer": "BIO-TECHNE CORP",
+      "title_of_class": "COM",
+      "cusip": "09073M104",
+      "value_usd": 67922218,
+      "shares": 937246
+    },
+    {
+      "name_of_issuer": "BLACK HILLS CORP",
+      "title_of_class": "COM",
+      "cusip": "092113109",
+      "value_usd": 127874415,
+      "shares": 1824692
+    },
+    {
+      "name_of_issuer": "BLACKSTONE INC",
+      "title_of_class": "COM",
+      "cusip": "09260D107",
+      "value_usd": 1596923681,
+      "shares": 14246613
+    },
+    {
+      "name_of_issuer": "BLACKROCK INC",
+      "title_of_class": "COM",
+      "cusip": "09290D101",
+      "value_usd": 4368647577,
+      "shares": 4128025
+    },
+    {
+      "name_of_issuer": "BLUE OWL CAPITAL INC",
+      "title_of_class": "COM CL A",
+      "cusip": "09581B103",
+      "value_usd": 150651397,
+      "shares": 16573311
+    },
+    {
+      "name_of_issuer": "BOEING CO",
+      "title_of_class": "COM",
+      "cusip": "097023105",
+      "value_usd": 1862436827,
+      "shares": 10010309
+    },
+    {
+      "name_of_issuer": "BOEING CO",
+      "title_of_class": "DEP CONV PFD A",
+      "cusip": "097023204",
+      "value_usd": 181890378,
+      "shares": 3074550
+    },
+    {
+      "name_of_issuer": "BOOKING HOLDINGS INC",
+      "title_of_class": "COM",
+      "cusip": "09857L108",
+      "value_usd": 1953638855,
+      "shares": 11992159
+    },
+    {
+      "name_of_issuer": "BOSTON SCIENTIFIC CORP",
+      "title_of_class": "COM",
+      "cusip": "101137107",
+      "value_usd": 752597850,
+      "shares": 17241496
+    },
+    {
+      "name_of_issuer": "BRAVEHEART BIO INC",
+      "title_of_class": "COM SHS",
+      "cusip": "10567X101",
+      "value_usd": 20888759,
+      "shares": 1034097
+    },
+    {
+      "name_of_issuer": "BRIGHTSPRING HEALTH SVCS INC",
+      "title_of_class": "COM",
+      "cusip": "10950A106",
+      "value_usd": 100701343,
+      "shares": 1774473
+    },
+    {
+      "name_of_issuer": "BRITISH AMERN TOB PLC",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "110448107",
+      "value_usd": 1735957106,
+      "shares": 31910509
+    },
+    {
+      "name_of_issuer": "BROADCOM INC",
+      "title_of_class": "COM",
+      "cusip": "11135F101",
+      "value_usd": 38178013652,
+      "shares": 108706484
+    },
+    {
+      "name_of_issuer": "BROOKFIELD CORP",
+      "title_of_class": "CL A LTD VT SH",
+      "cusip": "11271J107",
+      "value_usd": 135617163,
+      "shares": 3717326
+    },
+    {
+      "name_of_issuer": "BUILDERS FIRSTSOURCE INC",
+      "title_of_class": "COM",
+      "cusip": "12008R107",
+      "value_usd": 33089976,
+      "shares": 579957
+    },
+    {
+      "name_of_issuer": "THE CIGNA GROUP",
+      "title_of_class": "COM",
+      "cusip": "125523100",
+      "value_usd": 40913450,
+      "shares": 150511
+    },
+    {
+      "name_of_issuer": "CME GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "12572Q105",
+      "value_usd": 503832077,
+      "shares": 1923170
+    },
+    {
+      "name_of_issuer": "CSW INDUSTRIALS INC",
+      "title_of_class": "COM",
+      "cusip": "126402106",
+      "value_usd": 25721511,
+      "shares": 89286
+    },
+    {
+      "name_of_issuer": "CSX CORP",
+      "title_of_class": "COM",
+      "cusip": "126408103",
+      "value_usd": 848308433,
+      "shares": 18239267
+    },
+    {
+      "name_of_issuer": "CNX RES CORP",
+      "title_of_class": "COM",
+      "cusip": "12653C108",
+      "value_usd": 19990443,
+      "shares": 641336
+    },
+    {
+      "name_of_issuer": "CVS HEALTH CORP",
+      "title_of_class": "COM",
+      "cusip": "126650100",
+      "value_usd": 1872682211,
+      "shares": 21853140
+    },
+    {
+      "name_of_issuer": "CABOT CORP",
+      "title_of_class": "COM",
+      "cusip": "127055101",
+      "value_usd": 32750508,
+      "shares": 425829
+    },
+    {
+      "name_of_issuer": "CACTUS INC",
+      "title_of_class": "CL A",
+      "cusip": "127203107",
+      "value_usd": 48575154,
+      "shares": 780700
+    },
+    {
+      "name_of_issuer": "CADRE HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "12763L105",
+      "value_usd": 3763500,
+      "shares": 150000
+    },
+    {
+      "name_of_issuer": "CAMECO CORP",
+      "title_of_class": "COM",
+      "cusip": "13321L108",
+      "value_usd": 36437131,
+      "shares": 420291
+    },
+    {
+      "name_of_issuer": "CANADIAN NAT RES LTD MED TER",
+      "title_of_class": "COM",
+      "cusip": "136385101",
+      "value_usd": 4614808204,
+      "shares": 98116193
+    },
+    {
+      "name_of_issuer": "CAPITAL GROUP CORE EQUITY ET",
+      "title_of_class": "SHS CREAT UNIT",
+      "cusip": "14020V108",
+      "value_usd": 1975266,
+      "shares": 44388
+    },
+    {
+      "name_of_issuer": "CARETRUST REIT INC",
+      "title_of_class": "COM",
+      "cusip": "14174T107",
+      "value_usd": 127784073,
+      "shares": 3493277
+    },
+    {
+      "name_of_issuer": "CARRIER GLOBAL CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "14448C104",
+      "value_usd": 5744312845,
+      "shares": 104707863
+    },
+    {
+      "name_of_issuer": "CARVANA CO",
+      "title_of_class": "CL A",
+      "cusip": "146869102",
+      "value_usd": 4435843205,
+      "shares": 70925907
+    },
+    {
+      "name_of_issuer": "CASELLA WASTE SYS INC",
+      "title_of_class": "CL A",
+      "cusip": "147448104",
+      "value_usd": 130221799,
+      "shares": 1620682
+    },
+    {
+      "name_of_issuer": "CAVA GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "148929102",
+      "value_usd": 124307195,
+      "shares": 2297730
+    },
+    {
+      "name_of_issuer": "CATERPILLAR INC",
+      "title_of_class": "COM",
+      "cusip": "149123101",
+      "value_usd": 527989537,
+      "shares": 650998
+    },
+    {
+      "name_of_issuer": "CAVCO INDS INC DEL",
+      "title_of_class": "COM",
+      "cusip": "149568107",
+      "value_usd": 12724065,
+      "shares": 22711
+    },
+    {
+      "name_of_issuer": "CELANESE CORP DEL",
+      "title_of_class": "COM",
+      "cusip": "150870103",
+      "value_usd": 164197441,
+      "shares": 3700641
+    },
+    {
+      "name_of_issuer": "CENOVUS ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "15135U109",
+      "value_usd": 1242545894,
+      "shares": 39972105
+    },
+    {
+      "name_of_issuer": "CENTERPOINT ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "15189T107",
+      "value_usd": 2666445880,
+      "shares": 72456683
+    },
+    {
+      "name_of_issuer": "CEREBRAS SYSTEMS INC",
+      "title_of_class": "COM CL A",
+      "cusip": "15675D103",
+      "value_usd": 157467361,
+      "shares": 886391
+    },
+    {
+      "name_of_issuer": "CHARTER COMMUNICATIONS INC",
+      "title_of_class": "CL A",
+      "cusip": "16119P108",
+      "value_usd": 894445340,
+      "shares": 8065337
+    },
+    {
+      "name_of_issuer": "EXPAND ENERGY CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "165167735",
+      "value_usd": 550307258,
+      "shares": 6544261
+    },
+    {
+      "name_of_issuer": "CHEVRON CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "166764100",
+      "value_usd": 298733710,
+      "shares": 1462875
+    },
+    {
+      "name_of_issuer": "CHURCHILL DOWNS INC",
+      "title_of_class": "COM",
+      "cusip": "171484108",
+      "value_usd": 31533669,
+      "shares": 416671
+    },
+    {
+      "name_of_issuer": "CIENA CORP",
+      "title_of_class": "COM NEW",
+      "cusip": "171779309",
+      "value_usd": 603475262,
+      "shares": 1715272
+    },
+    {
+      "name_of_issuer": "CIPHER DIGITAL INC",
+      "title_of_class": "COM",
+      "cusip": "17253J106",
+      "value_usd": 81207222,
+      "shares": 5131578
+    },
+    {
+      "name_of_issuer": "CISCO SYS INC",
+      "title_of_class": "COM",
+      "cusip": "17275R102",
+      "value_usd": 8256574579,
+      "shares": 76712789
+    },
+    {
+      "name_of_issuer": "COCA COLA CO",
+      "title_of_class": "COM",
+      "cusip": "191216100",
+      "value_usd": 1861320314,
+      "shares": 21623048
+    },
+    {
+      "name_of_issuer": "COGENT COMM HOLDINGS INC",
+      "title_of_class": "COM NEW",
+      "cusip": "19239V302",
+      "value_usd": 2635497,
+      "shares": 338318
+    },
+    {
+      "name_of_issuer": "COGNIZANT TECHNOLOGY SOLUTIO",
+      "title_of_class": "CL A",
+      "cusip": "192446102",
+      "value_usd": 535972410,
+      "shares": 9330996
+    },
+    {
+      "name_of_issuer": "COMFORT SYS USA INC",
+      "title_of_class": "COM",
+      "cusip": "199908104",
+      "value_usd": 158609036,
+      "shares": 95889
+    },
+    {
+      "name_of_issuer": "COMCAST CORP NEW",
+      "title_of_class": "CL A",
+      "cusip": "20030N101",
+      "value_usd": 3486052667,
+      "shares": 160204894
+    },
+    {
+      "name_of_issuer": "GPGI INC",
+      "title_of_class": "COM CL A",
+      "cusip": "20459V105",
+      "value_usd": 136983919,
+      "shares": 11540347
+    },
+    {
+      "name_of_issuer": "CONMED CORP",
+      "title_of_class": "COM",
+      "cusip": "207410101",
+      "value_usd": 38012340,
+      "shares": 822244
+    },
+    {
+      "name_of_issuer": "CONOCOPHILLIPS",
+      "title_of_class": "COM",
+      "cusip": "20825C104",
+      "value_usd": 559973264,
+      "shares": 4474417
+    },
+    {
+      "name_of_issuer": "CONSTELLATION BRANDS INC",
+      "title_of_class": "CL A",
+      "cusip": "21036P108",
+      "value_usd": 1249765,
+      "shares": 11054
+    },
+    {
+      "name_of_issuer": "CONSTELLATION ENERGY CORP",
+      "title_of_class": "COM",
+      "cusip": "21037T109",
+      "value_usd": 1576543897,
+      "shares": 6201275
+    },
+    {
+      "name_of_issuer": "COPART INC",
+      "title_of_class": "COM",
+      "cusip": "217204106",
+      "value_usd": 235890,
+      "shares": 8647
+    },
+    {
+      "name_of_issuer": "CORNING INC",
+      "title_of_class": "COM",
+      "cusip": "219350105",
+      "value_usd": 5424704695,
+      "shares": 35279642
+    },
+    {
+      "name_of_issuer": "COSTCO WHOLESALE CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "22160K105",
+      "value_usd": 415956012,
+      "shares": 456923
+    },
+    {
+      "name_of_issuer": "COSTAR GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "22160N109",
+      "value_usd": 67211640,
+      "shares": 2452983
+    },
+    {
+      "name_of_issuer": "CRANE COMPANY",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "224408104",
+      "value_usd": 152515355,
+      "shares": 747551
+    },
+    {
+      "name_of_issuer": "CROWDSTRIKE HLDGS INC",
+      "title_of_class": "CL A",
+      "cusip": "22788C105",
+      "value_usd": 1150348845,
+      "shares": 4345187
+    },
+    {
+      "name_of_issuer": "CYTOKINETICS INC",
+      "title_of_class": "COM NEW",
+      "cusip": "23282W605",
+      "value_usd": 161237676,
+      "shares": 2446331
+    },
+    {
+      "name_of_issuer": "D R HORTON INC",
+      "title_of_class": "COM",
+      "cusip": "23331A109",
+      "value_usd": 908632391,
+      "shares": 6649168
+    },
+    {
+      "name_of_issuer": "DTE ENERGY CO",
+      "title_of_class": "COM",
+      "cusip": "233331107",
+      "value_usd": 1429642206,
+      "shares": 11737603
+    },
+    {
+      "name_of_issuer": "DT MIDSTREAM INC",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "23345M107",
+      "value_usd": 137321088,
+      "shares": 1149419
+    },
+    {
+      "name_of_issuer": "DANAHER CORP DEL",
+      "title_of_class": "COM",
+      "cusip": "235851102",
+      "value_usd": 3544121287,
+      "shares": 15995884
+    },
+    {
+      "name_of_issuer": "DATADOG INC",
+      "title_of_class": "CL A COM",
+      "cusip": "23804L103",
+      "value_usd": 30090364,
+      "shares": 109879
+    },
+    {
+      "name_of_issuer": "DENALI THERAPEUTICS INC",
+      "title_of_class": "COM",
+      "cusip": "24823R105",
+      "value_usd": 52975308,
+      "shares": 2562908
+    },
+    {
+      "name_of_issuer": "DIAMONDBACK ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "25278X109",
+      "value_usd": 223633539,
+      "shares": 1216656
+    },
+    {
+      "name_of_issuer": "DIODES INC",
+      "title_of_class": "COM",
+      "cusip": "254543101",
+      "value_usd": 49688211,
+      "shares": 513361
+    },
+    {
+      "name_of_issuer": "DOMINION ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "25746U109",
+      "value_usd": 5262199428,
+      "shares": 86949702
+    },
+    {
+      "name_of_issuer": "DOORDASH INC",
+      "title_of_class": "CL A",
+      "cusip": "25809K105",
+      "value_usd": 1886169728,
+      "shares": 10275824
+    },
+    {
+      "name_of_issuer": "DUKE ENERGY CORP NEW",
+      "title_of_class": "COM NEW",
+      "cusip": "26441C204",
+      "value_usd": 514472747,
+      "shares": 4512523
+    },
+    {
+      "name_of_issuer": "E L F BEAUTY INC",
+      "title_of_class": "COM",
+      "cusip": "26856L103",
+      "value_usd": 72356718,
+      "shares": 716616
+    },
+    {
+      "name_of_issuer": "EOG RES INC",
+      "title_of_class": "COM",
+      "cusip": "26875P101",
+      "value_usd": 2267510662,
+      "shares": 16459673
+    },
+    {
+      "name_of_issuer": "EAST WEST BANCORP INC",
+      "title_of_class": "COM",
+      "cusip": "27579R104",
+      "value_usd": 264289524,
+      "shares": 2132571
+    },
+    {
+      "name_of_issuer": "EASTMAN CHEM CO",
+      "title_of_class": "COM",
+      "cusip": "277432100",
+      "value_usd": 142726521,
+      "shares": 2201211
+    },
+    {
+      "name_of_issuer": "ECOLAB INC",
+      "title_of_class": "COM",
+      "cusip": "278865100",
+      "value_usd": 733462996,
+      "shares": 2671116
+    },
+    {
+      "name_of_issuer": "ELDORADO GOLD CORP NEW",
+      "title_of_class": "COM",
+      "cusip": "284902509",
+      "value_usd": 751654746,
+      "shares": 19522742
+    },
+    {
+      "name_of_issuer": "ENCOMPASS HEALTH CORP",
+      "title_of_class": "COM",
+      "cusip": "29261A100",
+      "value_usd": 120248737,
+      "shares": 989783
+    },
+    {
+      "name_of_issuer": "ENPRO INC",
+      "title_of_class": "COM",
+      "cusip": "29355X107",
+      "value_usd": 26958537,
+      "shares": 88025
+    },
+    {
+      "name_of_issuer": "ENSIGN GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "29358P101",
+      "value_usd": 400860792,
+      "shares": 2330586
+    },
+    {
+      "name_of_issuer": "ENTEGRIS INC",
+      "title_of_class": "COM",
+      "cusip": "29362U104",
+      "value_usd": 1725265627,
+      "shares": 11198541
+    },
+    {
+      "name_of_issuer": "ENTERGY CORP NEW",
+      "title_of_class": "COM",
+      "cusip": "29364G103",
+      "value_usd": 510459439,
+      "shares": 5142650
+    },
+    {
+      "name_of_issuer": "EQUINIX INC",
+      "title_of_class": "COM",
+      "cusip": "29444U700",
+      "value_usd": 341981823,
+      "shares": 338067
+    },
+    {
+      "name_of_issuer": "ESAB CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "29605J106",
+      "value_usd": 175249364,
+      "shares": 2660130
+    },
+    {
+      "name_of_issuer": "EXELON CORP",
+      "title_of_class": "COM",
+      "cusip": "30161N101",
+      "value_usd": 135720810,
+      "shares": 3359426
+    },
+    {
+      "name_of_issuer": "EXTRA SPACE STORAGE INC",
+      "title_of_class": "COM",
+      "cusip": "30225T102",
+      "value_usd": 832271161,
+      "shares": 6328577
+    },
+    {
+      "name_of_issuer": "EZCORP INC",
+      "title_of_class": "CL A NON VTG",
+      "cusip": "302301106",
+      "value_usd": 104839421,
+      "shares": 3522830
+    },
+    {
+      "name_of_issuer": "EXXONMOBIL HOLDINGS CORP",
+      "title_of_class": "COM SHS",
+      "cusip": "30233Q108",
+      "value_usd": 5083344909,
+      "shares": 31234242
+    },
+    {
+      "name_of_issuer": "META PLATFORMS INC",
+      "title_of_class": "CL A",
+      "cusip": "30303M102",
+      "value_usd": 31189532596,
+      "shares": 43007648
+    },
+    {
+      "name_of_issuer": "FAIR ISAAC CORP",
+      "title_of_class": "COM",
+      "cusip": "303250104",
+      "value_usd": 735468445,
+      "shares": 1241209
+    },
+    {
+      "name_of_issuer": "ONEOK INC NEW",
+      "title_of_class": "COM",
+      "cusip": "30609A109",
+      "value_usd": 540960422,
+      "shares": 6342148
+    },
+    {
+      "name_of_issuer": "FEDERAL SIGNAL CORP",
+      "title_of_class": "COM",
+      "cusip": "313855108",
+      "value_usd": 20136636,
+      "shares": 181755
+    },
+    {
+      "name_of_issuer": "FEDEX CORP",
+      "title_of_class": "COM",
+      "cusip": "31428X106",
+      "value_usd": 2715936,
+      "shares": 9524
+    },
+    {
+      "name_of_issuer": "FEDEX FGHT HLDG CO INC",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "314352105",
+      "value_usd": 5617801,
+      "shares": 51357
+    },
+    {
+      "name_of_issuer": "FERGUSON ENTERPRISES INC",
+      "title_of_class": "COMMON STOCK NEW",
+      "cusip": "31488V107",
+      "value_usd": 473076346,
+      "shares": 2124997
+    },
+    {
+      "name_of_issuer": "FERVO ENERGY CO",
+      "title_of_class": "CL A COM",
+      "cusip": "31556C106",
+      "value_usd": 81545653,
+      "shares": 6000416
+    },
+    {
+      "name_of_issuer": "FIDELITY NATL INFORMATION SV",
+      "title_of_class": "COM",
+      "cusip": "31620M106",
+      "value_usd": 359647968,
+      "shares": 10931477
+    },
+    {
+      "name_of_issuer": "FIRST TR EXCHANGE TRADED FD",
+      "title_of_class": "NASD TECH DIV",
+      "cusip": "33738R118",
+      "value_usd": 363388,
+      "shares": 3219
+    },
+    {
+      "name_of_issuer": "FIRSTCASH HOLDINGS INC",
+      "title_of_class": "COM",
+      "cusip": "33768G107",
+      "value_usd": 154421593,
+      "shares": 731059
+    },
+    {
+      "name_of_issuer": "FORMFACTOR INC",
+      "title_of_class": "COM",
+      "cusip": "346375108",
+      "value_usd": 78631573,
+      "shares": 526633
+    },
+    {
+      "name_of_issuer": "FRANCO NEV CORP",
+      "title_of_class": "COM",
+      "cusip": "351858105",
+      "value_usd": 377580004,
+      "shares": 1585779
+    },
+    {
+      "name_of_issuer": "FREEPORT MCMORAN INC",
+      "title_of_class": "CL B",
+      "cusip": "35671D857",
+      "value_usd": 3220775839,
+      "shares": 46010785
+    },
+    {
+      "name_of_issuer": "GFL ENVIRONMENTAL INC",
+      "title_of_class": "SUB VTG SHS",
+      "cusip": "36168Q104",
+      "value_usd": 1110204969,
+      "shares": 26546338
+    },
+    {
+      "name_of_issuer": "GE HEALTHCARE TECHNOLOGIES I",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "36266G107",
+      "value_usd": 24894273,
+      "shares": 380821
+    },
+    {
+      "name_of_issuer": "GALAXY DIGITAL INC.",
+      "title_of_class": "CL A",
+      "cusip": "36317J209",
+      "value_usd": 417790354,
+      "shares": 18372487
+    },
+    {
+      "name_of_issuer": "GALLAGHER ARTHUR J & CO",
+      "title_of_class": "COM",
+      "cusip": "363576109",
+      "value_usd": 556710412,
+      "shares": 2440540
+    },
+    {
+      "name_of_issuer": "GAP INC",
+      "title_of_class": "COM",
+      "cusip": "364760108",
+      "value_usd": 66329119,
+      "shares": 2904077
+    },
+    {
+      "name_of_issuer": "GE VERNOVA INC",
+      "title_of_class": "COM",
+      "cusip": "36828A101",
+      "value_usd": 14745481,
+      "shares": 15340
+    },
+    {
+      "name_of_issuer": "GENERAC HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "368736104",
+      "value_usd": 138326415,
+      "shares": 668405
+    },
+    {
+      "name_of_issuer": "GENERAL DYNAMICS CORP",
+      "title_of_class": "COM",
+      "cusip": "369550108",
+      "value_usd": 1281221899,
+      "shares": 3861073
+    },
+    {
+      "name_of_issuer": "GE AEROSPACE",
+      "title_of_class": "COM NEW",
+      "cusip": "369604301",
+      "value_usd": 9131162262,
+      "shares": 29238190
+    },
+    {
+      "name_of_issuer": "GILEAD SCIENCES INC",
+      "title_of_class": "COM",
+      "cusip": "375558103",
+      "value_usd": 3574341919,
+      "shares": 23980766
+    },
+    {
+      "name_of_issuer": "GLACIER BANCORP INC NEW",
+      "title_of_class": "COM",
+      "cusip": "37637Q105",
+      "value_usd": 120312043,
+      "shares": 2785001
+    },
+    {
+      "name_of_issuer": "HDFC BANK LTD",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "40415F101",
+      "value_usd": 27076006,
+      "shares": 1211995
+    },
+    {
+      "name_of_issuer": "HALLIBURTON CO",
+      "title_of_class": "COM",
+      "cusip": "406216101",
+      "value_usd": 108111539,
+      "shares": 3399734
+    },
+    {
+      "name_of_issuer": "HEICO CORP NEW",
+      "title_of_class": "COM",
+      "cusip": "422806109",
+      "value_usd": 53514313,
+      "shares": 176509
+    },
+    {
+      "name_of_issuer": "HEICO CORP NEW",
+      "title_of_class": "CL A",
+      "cusip": "422806208",
+      "value_usd": 42655174,
+      "shares": 186814
+    },
+    {
+      "name_of_issuer": "HERSHEY CO",
+      "title_of_class": "COM",
+      "cusip": "427866108",
+      "value_usd": 427541723,
+      "shares": 2712621
+    },
+    {
+      "name_of_issuer": "HILTON WORLDWIDE HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "43300A203",
+      "value_usd": 253573154,
+      "shares": 796963
+    },
+    {
+      "name_of_issuer": "HOME BANCSHARES INC",
+      "title_of_class": "COM",
+      "cusip": "436893200",
+      "value_usd": 152345166,
+      "shares": 5406145
+    },
+    {
+      "name_of_issuer": "HOME DEPOT INC",
+      "title_of_class": "COM",
+      "cusip": "437076102",
+      "value_usd": 5127106340,
+      "shares": 18022018
+    },
+    {
+      "name_of_issuer": "HONEYWELL INTL INC",
+      "title_of_class": "COM",
+      "cusip": "438516205",
+      "value_usd": 738737163,
+      "shares": 3502127
+    },
+    {
+      "name_of_issuer": "HOULIHAN LOKEY INC",
+      "title_of_class": "CL A",
+      "cusip": "441593100",
+      "value_usd": 136018528,
+      "shares": 1076607
+    },
+    {
+      "name_of_issuer": "HOWMET AEROSPACE INC",
+      "title_of_class": "COM",
+      "cusip": "443201108",
+      "value_usd": 554694461,
+      "shares": 2452203
+    },
+    {
+      "name_of_issuer": "H WORLD GROUP LTD",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "44332N106",
+      "value_usd": 12743529,
+      "shares": 297746
+    },
+    {
+      "name_of_issuer": "HUMANA INC",
+      "title_of_class": "COM",
+      "cusip": "444859102",
+      "value_usd": 428730371,
+      "shares": 1123209
+    },
+    {
+      "name_of_issuer": "HUT 8 CORP",
+      "title_of_class": "COM",
+      "cusip": "44812J104",
+      "value_usd": 89174459,
+      "shares": 1035708
+    },
+    {
+      "name_of_issuer": "HYCROFT MINING HOLDING CORP",
+      "title_of_class": "CL A NEW",
+      "cusip": "44862P208",
+      "value_usd": 29288470,
+      "shares": 1538260
+    },
+    {
+      "name_of_issuer": "IES HOLDINGS INC",
+      "title_of_class": "COM",
+      "cusip": "44951W106",
+      "value_usd": 126470843,
+      "shares": 393892
+    },
+    {
+      "name_of_issuer": "IRHYTHM HOLDINGS INC",
+      "title_of_class": "COM",
+      "cusip": "450056106",
+      "value_usd": 24135246,
+      "shares": 212346
+    },
+    {
+      "name_of_issuer": "ICICI BK LTD",
+      "title_of_class": "ADR",
+      "cusip": "45104G104",
+      "value_usd": 573424,
+      "shares": 21043
+    },
+    {
+      "name_of_issuer": "IDACORP INC",
+      "title_of_class": "COM",
+      "cusip": "451107106",
+      "value_usd": 115655262,
+      "shares": 884688
+    },
+    {
+      "name_of_issuer": "IDEAYA BIOSCIENCES INC",
+      "title_of_class": "COM",
+      "cusip": "45166A102",
+      "value_usd": 205198838,
+      "shares": 5340938
+    },
+    {
+      "name_of_issuer": "IDEXX LABS INC",
+      "title_of_class": "COM",
+      "cusip": "45168D104",
+      "value_usd": 413245638,
+      "shares": 791295
+    },
+    {
+      "name_of_issuer": "ILLINOIS TOOL WKS INC",
+      "title_of_class": "COM",
+      "cusip": "452308109",
+      "value_usd": 1281251330,
+      "shares": 4979940
+    },
+    {
+      "name_of_issuer": "INGERSOLL RAND INC",
+      "title_of_class": "COM",
+      "cusip": "45687V106",
+      "value_usd": 1843005624,
+      "shares": 24536838
+    },
+    {
+      "name_of_issuer": "INHIBRX BIOSCIENCES INC",
+      "title_of_class": "COM",
+      "cusip": "45720N103",
+      "value_usd": 36275597,
+      "shares": 362466
+    },
+    {
+      "name_of_issuer": "INSTALLED BLDG PRODS INC",
+      "title_of_class": "COM",
+      "cusip": "45780R101",
+      "value_usd": 40030006,
+      "shares": 208620
+    },
+    {
+      "name_of_issuer": "INTEL CORP",
+      "title_of_class": "COM",
+      "cusip": "458140100",
+      "value_usd": 12730480470,
+      "shares": 105887008
+    },
+    {
+      "name_of_issuer": "INTERNATIONAL PAPER CO",
+      "title_of_class": "COM",
+      "cusip": "460146103",
+      "value_usd": 2602633154,
+      "shares": 78463364
+    },
+    {
+      "name_of_issuer": "INTUITIVE SURGICAL INC",
+      "title_of_class": "COM NEW",
+      "cusip": "46120E602",
+      "value_usd": 898174103,
+      "shares": 2208824
+    },
+    {
+      "name_of_issuer": "INVESCO EXCH TRADED FD TR II",
+      "title_of_class": "S&P SMLCP INFO",
+      "cusip": "46138E115",
+      "value_usd": 321281,
+      "shares": 4017
+    },
+    {
+      "name_of_issuer": "IONIS PHARMACEUTICALS INC",
+      "title_of_class": "COM",
+      "cusip": "462222100",
+      "value_usd": 14820942,
+      "shares": 331936
+    },
+    {
+      "name_of_issuer": "IQVIA HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "46266C105",
+      "value_usd": 1104139,
+      "shares": 4107
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "GBL COMM SVC ETF",
+      "cusip": "464287275",
+      "value_usd": 596237,
+      "shares": 5017
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "EXPANDED TECH",
+      "cusip": "464287515",
+      "value_usd": 1701275,
+      "shares": 16169
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "ISHARES SEMICDTR",
+      "cusip": "464287523",
+      "value_usd": 1243382,
+      "shares": 2191
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "US INDUSTRIALS",
+      "cusip": "464287754",
+      "value_usd": 1977849,
+      "shares": 12739
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "US HOME CONS ETF",
+      "cusip": "464288752",
+      "value_usd": 268419,
+      "shares": 3037
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "U.S. MED DVC ETF",
+      "cusip": "464288810",
+      "value_usd": 1687538,
+      "shares": 32584
+    },
+    {
+      "name_of_issuer": "ISHARES TR",
+      "title_of_class": "US HLTHCR PR ETF",
+      "cusip": "464288828",
+      "value_usd": 219767,
+      "shares": 3969
+    },
+    {
+      "name_of_issuer": "ITAU UNIBANCO HLDG S A",
+      "title_of_class": "SPON ADR REP PFD",
+      "cusip": "465562106",
+      "value_usd": 1016885608,
+      "shares": 119227595
+    },
+    {
+      "name_of_issuer": "JPMORGAN CHASE & CO",
+      "title_of_class": "COM",
+      "cusip": "46625H100",
+      "value_usd": 9045237845,
+      "shares": 27340363
+    },
+    {
+      "name_of_issuer": "JBT MAREL CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "477839104",
+      "value_usd": 85952266,
+      "shares": 814019
+    },
+    {
+      "name_of_issuer": "JOHNSON & JOHNSON",
+      "title_of_class": "COM",
+      "cusip": "478160104",
+      "value_usd": 1387807123,
+      "shares": 5242120
+    },
+    {
+      "name_of_issuer": "KB FINL GROUP INC",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "48241A105",
+      "value_usd": 6049863,
+      "shares": 47302
+    },
+    {
+      "name_of_issuer": "KLA CORP",
+      "title_of_class": "COM NEW",
+      "cusip": "482480100",
+      "value_usd": 1889836161,
+      "shares": 9693807
+    },
+    {
+      "name_of_issuer": "KKR & CO INC",
+      "title_of_class": "COM",
+      "cusip": "48251W104",
+      "value_usd": 1038802057,
+      "shares": 11377416
+    },
+    {
+      "name_of_issuer": "KKR & CO INC",
+      "title_of_class": "6.25 CON SER D",
+      "cusip": "48251W500",
+      "value_usd": 150221683,
+      "shares": 3568211
+    },
+    {
+      "name_of_issuer": "KT CORP",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "48268K101",
+      "value_usd": 137286174,
+      "shares": 7244653
+    },
+    {
+      "name_of_issuer": "KARDIGAN INC",
+      "title_of_class": "COM",
+      "cusip": "485925101",
+      "value_usd": 53363789,
+      "shares": 3617884
+    },
+    {
+      "name_of_issuer": "KILROY REALTY CORP",
+      "title_of_class": "COM",
+      "cusip": "49427F108",
+      "value_usd": 101256713,
+      "shares": 3043484
+    },
+    {
+      "name_of_issuer": "KIMBERLY-CLARK CORP",
+      "title_of_class": "COM",
+      "cusip": "494368103",
+      "value_usd": 156516716,
+      "shares": 1606453
+    },
+    {
+      "name_of_issuer": "KIMCO REALTY CORP",
+      "title_of_class": "COM",
+      "cusip": "49446R109",
+      "value_usd": 6751796,
+      "shares": 303998
+    },
+    {
+      "name_of_issuer": "KNIFE RIVER CORP",
+      "title_of_class": "COMMON STOCK",
+      "cusip": "498894104",
+      "value_usd": 59853078,
+      "shares": 1187090
+    },
+    {
+      "name_of_issuer": "KYMERA THERAPEUTICS INC",
+      "title_of_class": "COM",
+      "cusip": "501575104",
+      "value_usd": 126364957,
+      "shares": 1130378
+    },
+    {
+      "name_of_issuer": "L3HARRIS TECHNOLOGIES INC",
+      "title_of_class": "COM",
+      "cusip": "502431109",
+      "value_usd": 92102448,
+      "shares": 388979
+    },
+    {
+      "name_of_issuer": "LATTICE SEMICONDUCTOR CORP",
+      "title_of_class": "COM",
+      "cusip": "518415104",
+      "value_usd": 741999707,
+      "shares": 5906709
+    },
+    {
+      "name_of_issuer": "LAZARD INC",
+      "title_of_class": "COM",
+      "cusip": "52110M109",
+      "value_usd": 81178218,
+      "shares": 2240636
+    },
+    {
+      "name_of_issuer": "ELI LILLY & CO",
+      "title_of_class": "COM",
+      "cusip": "532457108",
+      "value_usd": 19670092948,
+      "shares": 16998595
+    },
+    {
+      "name_of_issuer": "LOCKHEED MARTIN CORP",
+      "title_of_class": "COM",
+      "cusip": "539830109",
+      "value_usd": 502030363,
+      "shares": 985823
+    },
+    {
+      "name_of_issuer": "LOUISIANA PAC CORP",
+      "title_of_class": "COM",
+      "cusip": "546347105",
+      "value_usd": 20772448,
+      "shares": 321804
+    },
+    {
+      "name_of_issuer": "MSA SAFETY INC",
+      "title_of_class": "COM",
+      "cusip": "553498106",
+      "value_usd": 112930853,
+      "shares": 634871
+    },
+    {
+      "name_of_issuer": "MACOM TECH SOLUTIONS HLDGS I",
+      "title_of_class": "COM",
+      "cusip": "55405Y100",
+      "value_usd": 241355614,
+      "shares": 847397
+    },
+    {
+      "name_of_issuer": "MAGNITE INC",
+      "title_of_class": "COM",
+      "cusip": "55955D100",
+      "value_usd": 14324618,
+      "shares": 567087
+    },
+    {
+      "name_of_issuer": "MARSH & MCLENNAN COS INC",
+      "title_of_class": "COM",
+      "cusip": "571748102",
+      "value_usd": 1721001562,
+      "shares": 10080477
+    },
+    {
+      "name_of_issuer": "MARVELL TECHNOLOGY INC",
+      "title_of_class": "COM",
+      "cusip": "573874104",
+      "value_usd": 330180839,
+      "shares": 1249693
+    },
+    {
+      "name_of_issuer": "MASTERCARD INCORPORATED",
+      "title_of_class": "CL A",
+      "cusip": "57636Q104",
+      "value_usd": 5863621579,
+      "shares": 10632208
+    },
+    {
+      "name_of_issuer": "MATERION CORP",
+      "title_of_class": "COM",
+      "cusip": "576690101",
+      "value_usd": 269540395,
+      "shares": 999816
+    },
+    {
+      "name_of_issuer": "MATSON INC",
+      "title_of_class": "COM",
+      "cusip": "57686G105",
+      "value_usd": 146491534,
+      "shares": 666962
+    },
+    {
+      "name_of_issuer": "MAXLINEAR INC",
+      "title_of_class": "COM",
+      "cusip": "57776J100",
+      "value_usd": 66074228,
+      "shares": 731638
+    },
+    {
+      "name_of_issuer": "MCDONALDS CORP",
+      "title_of_class": "COM",
+      "cusip": "580135101",
+      "value_usd": 3060996401,
+      "shares": 13254443
+    },
+    {
+      "name_of_issuer": "MCGRATH RENTCORP",
+      "title_of_class": "COM",
+      "cusip": "580589109",
+      "value_usd": 35379090,
+      "shares": 309393
+    },
+    {
+      "name_of_issuer": "MEDLINE INC",
+      "title_of_class": "COM CL A",
+      "cusip": "58507V107",
+      "value_usd": 1657164017,
+      "shares": 47756528
+    },
+    {
+      "name_of_issuer": "MERCADOLIBRE  INC",
+      "title_of_class": "COM",
+      "cusip": "58733R102",
+      "value_usd": 5287475773,
+      "shares": 3058954
+    },
+    {
+      "name_of_issuer": "MERCK & CO INC",
+      "title_of_class": "COM",
+      "cusip": "58933Y105",
+      "value_usd": 100818548,
+      "shares": 693817
+    },
+    {
+      "name_of_issuer": "MICROSOFT CORP",
+      "title_of_class": "COM",
+      "cusip": "594918104",
+      "value_usd": 48557712717,
+      "shares": 94674551
+    },
+    {
+      "name_of_issuer": "STRATEGY INC",
+      "title_of_class": "CL A NEW",
+      "cusip": "594972408",
+      "value_usd": 651863085,
+      "shares": 4257970
+    },
+    {
+      "name_of_issuer": "MICRON TECHNOLOGY INC",
+      "title_of_class": "COM",
+      "cusip": "595112103",
+      "value_usd": 4587177470,
+      "shares": 4306764
+    },
+    {
+      "name_of_issuer": "MIZUHO FINANCIAL GROUP INC",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "60687Y109",
+      "value_usd": 3191390,
+      "shares": 290126
+    },
+    {
+      "name_of_issuer": "MODINE MFG CO",
+      "title_of_class": "COM",
+      "cusip": "607828100",
+      "value_usd": 287871854,
+      "shares": 1537777
+    },
+    {
+      "name_of_issuer": "MOLINA HEALTHCARE INC",
+      "title_of_class": "COM",
+      "cusip": "60855R100",
+      "value_usd": 207090029,
+      "shares": 1095135
+    },
+    {
+      "name_of_issuer": "MONDELEZ INTL INC",
+      "title_of_class": "CL A",
+      "cusip": "609207105",
+      "value_usd": 3656972323,
+      "shares": 63238951
+    },
+    {
+      "name_of_issuer": "MONSTER BEVERAGE CORP NEW",
+      "title_of_class": "COM",
+      "cusip": "61174X109",
+      "value_usd": 500231712,
+      "shares": 12018837
+    },
+    {
+      "name_of_issuer": "MOODYS CORP",
+      "title_of_class": "COM",
+      "cusip": "615369105",
+      "value_usd": 293822,
+      "shares": 647
+    },
+    {
+      "name_of_issuer": "MORGAN STANLEY",
+      "title_of_class": "COM NEW",
+      "cusip": "617446448",
+      "value_usd": 3266173431,
+      "shares": 17365255
+    },
+    {
+      "name_of_issuer": "MOTOROLA SOLUTIONS INC",
+      "title_of_class": "COM NEW",
+      "cusip": "620076307",
+      "value_usd": 586399213,
+      "shares": 1314885
+    },
+    {
+      "name_of_issuer": "NVR INC",
+      "title_of_class": "COM",
+      "cusip": "62944T105",
+      "value_usd": 1012089436,
+      "shares": 164450
+    },
+    {
+      "name_of_issuer": "NETFLIX INC.",
+      "title_of_class": "COM",
+      "cusip": "64110L106",
+      "value_usd": 5246530128,
+      "shares": 75401772
+    },
+    {
+      "name_of_issuer": "VIPER ENERGY INC",
+      "title_of_class": "CL A",
+      "cusip": "64361Q101",
+      "value_usd": 50798160,
+      "shares": 1273456
+    },
+    {
+      "name_of_issuer": "NEWMONT CORP",
+      "title_of_class": "COM",
+      "cusip": "651639106",
+      "value_usd": 235718743,
+      "shares": 2043686
+    },
+    {
+      "name_of_issuer": "NEXTERA ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "65339F101",
+      "value_usd": 1533497589,
+      "shares": 20246855
+    },
+    {
+      "name_of_issuer": "NEXTERA ENERGY INC",
+      "title_of_class": "UNIT 11/01/2027",
+      "cusip": "65339F119",
+      "value_usd": 193331349,
+      "shares": 4271572
+    },
+    {
+      "name_of_issuer": "NORTHROP GRUMMAN CORP",
+      "title_of_class": "COM",
+      "cusip": "666807102",
+      "value_usd": 75226552,
+      "shares": 155002
+    },
+    {
+      "name_of_issuer": "NOVO-NORDISK A S",
+      "title_of_class": "ADR",
+      "cusip": "670100205",
+      "value_usd": 3750461,
+      "shares": 97898
+    },
+    {
+      "name_of_issuer": "NVIDIA CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "67066G104",
+      "value_usd": 48481292753,
+      "shares": 212285219
+    },
+    {
+      "name_of_issuer": "OLD DOMINION FREIGHT LINE IN",
+      "title_of_class": "COM",
+      "cusip": "679580100",
+      "value_usd": 95144414,
+      "shares": 547310
+    },
+    {
+      "name_of_issuer": "OLLIES BARGAIN OUTLET HLDGS",
+      "title_of_class": "COM",
+      "cusip": "681116109",
+      "value_usd": 256591812,
+      "shares": 2995818
+    },
+    {
+      "name_of_issuer": "OMNICOM GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "681919106",
+      "value_usd": 496539146,
+      "shares": 6743707
+    },
+    {
+      "name_of_issuer": "ORACLE CORP",
+      "title_of_class": "COM",
+      "cusip": "68389X105",
+      "value_usd": 9276651508,
+      "shares": 67564670
+    },
+    {
+      "name_of_issuer": "ORACLE CORP",
+      "title_of_class": "6.5 DEP CUM SR D",
+      "cusip": "68389X204",
+      "value_usd": 2152256357,
+      "shares": 48649556
+    },
+    {
+      "name_of_issuer": "OSHKOSH CORP",
+      "title_of_class": "COM",
+      "cusip": "688239201",
+      "value_usd": 223824879,
+      "shares": 1737501
+    },
+    {
+      "name_of_issuer": "OTIS WORLDWIDE CORP",
+      "title_of_class": "COM",
+      "cusip": "68902V107",
+      "value_usd": 187427614,
+      "shares": 2913986
+    },
+    {
+      "name_of_issuer": "OVINTIV INC",
+      "title_of_class": "COM",
+      "cusip": "69047Q102",
+      "value_usd": 586378350,
+      "shares": 10141445
+    },
+    {
+      "name_of_issuer": "PG&E CORP",
+      "title_of_class": "COM",
+      "cusip": "69331C108",
+      "value_usd": 602708456,
+      "shares": 49200813
+    },
+    {
+      "name_of_issuer": "PNC FINL SVCS GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "693475105",
+      "value_usd": 1718999988,
+      "shares": 7734496
+    },
+    {
+      "name_of_issuer": "PACCAR INC",
+      "title_of_class": "COM",
+      "cusip": "693718108",
+      "value_usd": 30589003,
+      "shares": 278563
+    },
+    {
+      "name_of_issuer": "PACKAGING CORP AMER",
+      "title_of_class": "COM",
+      "cusip": "695156109",
+      "value_usd": 6171221,
+      "shares": 26918
+    },
+    {
+      "name_of_issuer": "PALO ALTO NETWORKS INC",
+      "title_of_class": "COM",
+      "cusip": "697435105",
+      "value_usd": 747688714,
+      "shares": 1881884
+    },
+    {
+      "name_of_issuer": "PAR TECHNOLOGY CORP",
+      "title_of_class": "COM",
+      "cusip": "698884103",
+      "value_usd": 14142363,
+      "shares": 1027788
+    },
+    {
+      "name_of_issuer": "PATRICK INDS INC",
+      "title_of_class": "COM",
+      "cusip": "703343103",
+      "value_usd": 105939530,
+      "shares": 1562991
+    },
+    {
+      "name_of_issuer": "PEPSICO INC",
+      "title_of_class": "COM",
+      "cusip": "713448108",
+      "value_usd": 572960617,
+      "shares": 4521425
+    },
+    {
+      "name_of_issuer": "PHILIP MORRIS INTL INC",
+      "title_of_class": "COM",
+      "cusip": "718172109",
+      "value_usd": 16335374450,
+      "shares": 85604051
+    },
+    {
+      "name_of_issuer": "PINNACLE WEST CAP CORP",
+      "title_of_class": "COM",
+      "cusip": "723484101",
+      "value_usd": 1534808309,
+      "shares": 16496220
+    },
+    {
+      "name_of_issuer": "PROCTER & GAMBLE CO",
+      "title_of_class": "COM",
+      "cusip": "742718109",
+      "value_usd": 947465540,
+      "shares": 6521593
+    },
+    {
+      "name_of_issuer": "PROGRESSIVE CORP",
+      "title_of_class": "COM",
+      "cusip": "743315103",
+      "value_usd": 5757964559,
+      "shares": 27774211
+    },
+    {
+      "name_of_issuer": "PROLOGIS INC.",
+      "title_of_class": "COM",
+      "cusip": "74340W103",
+      "value_usd": 2117742801,
+      "shares": 16310306
+    },
+    {
+      "name_of_issuer": "PUBLIC SVC ENTERPRISE GROUP",
+      "title_of_class": "COM",
+      "cusip": "744573106",
+      "value_usd": 727375619,
+      "shares": 10801515
+    },
+    {
+      "name_of_issuer": "PUBLIC STORAGE",
+      "title_of_class": "COM",
+      "cusip": "74460D109",
+      "value_usd": 378399445,
+      "shares": 1337849
+    },
+    {
+      "name_of_issuer": "PULTE GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "745867101",
+      "value_usd": 103646222,
+      "shares": 893040
+    },
+    {
+      "name_of_issuer": "Q2 HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "74736L109",
+      "value_usd": 75395295,
+      "shares": 1359944
+    },
+    {
+      "name_of_issuer": "QUANTINUUM INC",
+      "title_of_class": "CL A COM",
+      "cusip": "74768A104",
+      "value_usd": 40051522,
+      "shares": 833365
+    },
+    {
+      "name_of_issuer": "RTX CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "75513E101",
+      "value_usd": 9516218070,
+      "shares": 51258777
+    },
+    {
+      "name_of_issuer": "REPLIGEN CORP",
+      "title_of_class": "COM",
+      "cusip": "759916109",
+      "value_usd": 138050167,
+      "shares": 718151
+    },
+    {
+      "name_of_issuer": "RESTAURANT BRANDS INTL INC",
+      "title_of_class": "COM",
+      "cusip": "76131D103",
+      "value_usd": 200780884,
+      "shares": 2824717
+    },
+    {
+      "name_of_issuer": "RHYTHM PHARMACEUTICALS INC",
+      "title_of_class": "COM",
+      "cusip": "76243J105",
+      "value_usd": 151849072,
+      "shares": 1594802
+    },
+    {
+      "name_of_issuer": "ROBERT HALF INC.",
+      "title_of_class": "COM",
+      "cusip": "770323103",
+      "value_usd": 44645407,
+      "shares": 1214841
+    },
+    {
+      "name_of_issuer": "ROCKET COS INC",
+      "title_of_class": "COM CL A",
+      "cusip": "77311W101",
+      "value_usd": 385119655,
+      "shares": 33458198
+    },
+    {
+      "name_of_issuer": "ROGERS CORP",
+      "title_of_class": "COM",
+      "cusip": "775133101",
+      "value_usd": 141539616,
+      "shares": 925156
+    },
+    {
+      "name_of_issuer": "SHELL PLC",
+      "title_of_class": "SPON ADS",
+      "cusip": "780259305",
+      "value_usd": 70721097,
+      "shares": 744041
+    },
+    {
+      "name_of_issuer": "ROYAL GOLD INC",
+      "title_of_class": "COM",
+      "cusip": "780287108",
+      "value_usd": 331800424,
+      "shares": 1405934
+    },
+    {
+      "name_of_issuer": "RYANAIR HOLDINGS PLC",
+      "title_of_class": "SPONSORED ADR",
+      "cusip": "783513203",
+      "value_usd": 2025935,
+      "shares": 36510
+    },
+    {
+      "name_of_issuer": "SK HYNIX INC",
+      "title_of_class": "AMERICAN DEPOSIT",
+      "cusip": "78392B206",
+      "value_usd": 581836533,
+      "shares": 3158643
+    },
+    {
+      "name_of_issuer": "S&P GLOBAL INC",
+      "title_of_class": "COM",
+      "cusip": "78409V104",
+      "value_usd": 2189306,
+      "shares": 5561
+    },
+    {
+      "name_of_issuer": "SLM CORP",
+      "title_of_class": "COM",
+      "cusip": "78442P106",
+      "value_usd": 48792634,
+      "shares": 2156104
+    },
+    {
+      "name_of_issuer": "STATE STR SPDR S&P 500 ETF T",
+      "title_of_class": "TR UNIT",
+      "cusip": "78462F103",
+      "value_usd": 12514367,
+      "shares": 16376
+    },
+    {
+      "name_of_issuer": "SPDR SERIES TRUST",
+      "title_of_class": "ST STR SP AERO",
+      "cusip": "78464A631",
+      "value_usd": 1438957,
+      "shares": 6172
+    },
+    {
+      "name_of_issuer": "SPDR SERIES TRUST",
+      "title_of_class": "ST STR SP HOME",
+      "cusip": "78464A888",
+      "value_usd": 1090834,
+      "shares": 11249
+    },
+    {
+      "name_of_issuer": "SPDR SERIES TRUST",
+      "title_of_class": "ST STR BLO 1 ETF",
+      "cusip": "78468R663",
+      "value_usd": 16313596,
+      "shares": 177999
+    },
+    {
+      "name_of_issuer": "SAIA INC",
+      "title_of_class": "COM",
+      "cusip": "78709Y105",
+      "value_usd": 132970693,
+      "shares": 398426
+    },
+    {
+      "name_of_issuer": "SALESFORCE INC",
+      "title_of_class": "COM",
+      "cusip": "79466L302",
+      "value_usd": 1648365416,
+      "shares": 7180709
+    },
+    {
+      "name_of_issuer": "SAP SE",
+      "title_of_class": "SPON ADR",
+      "cusip": "803054204",
+      "value_usd": 989423,
+      "shares": 4693
+    },
+    {
+      "name_of_issuer": "SAVERS VALUE VLG INC",
+      "title_of_class": "COM",
+      "cusip": "80517M109",
+      "value_usd": 38777462,
+      "shares": 4210365
+    },
+    {
+      "name_of_issuer": "SLB LIMITED",
+      "title_of_class": "COM STK",
+      "cusip": "806857108",
+      "value_usd": 25973314,
+      "shares": 533114
+    },
+    {
+      "name_of_issuer": "SEA LTD",
+      "title_of_class": "SPONSORD ADS",
+      "cusip": "81141R100",
+      "value_usd": 495732688,
+      "shares": 5091504
+    },
+    {
+      "name_of_issuer": "SELECT SECTOR SPDR TR",
+      "title_of_class": "ST STR DISCR ETF",
+      "cusip": "81369Y407",
+      "value_usd": 363351,
+      "shares": 3328
+    },
+    {
+      "name_of_issuer": "SEMTECH CORP",
+      "title_of_class": "COM",
+      "cusip": "816850101",
+      "value_usd": 504291402,
+      "shares": 2827538
+    },
+    {
+      "name_of_issuer": "SERVICENOW INC",
+      "title_of_class": "COM",
+      "cusip": "81762P102",
+      "value_usd": 389648470,
+      "shares": 2907610
+    },
+    {
+      "name_of_issuer": "SERVICETITAN INC",
+      "title_of_class": "SHS CL A",
+      "cusip": "81764X103",
+      "value_usd": 24410656,
+      "shares": 371039
+    },
+    {
+      "name_of_issuer": "SHERWIN WILLIAMS CO",
+      "title_of_class": "COM",
+      "cusip": "824348106",
+      "value_usd": 862250539,
+      "shares": 2667127
+    },
+    {
+      "name_of_issuer": "SHINHAN FINANCIAL GROUP CO L",
+      "title_of_class": "SPN ADR RESTRD",
+      "cusip": "824596100",
+      "value_usd": 2077764,
+      "shares": 25404
+    },
+    {
+      "name_of_issuer": "SHOPIFY INC",
+      "title_of_class": "CL A SUB VTG SHS",
+      "cusip": "82509L107",
+      "value_usd": 351139991,
+      "shares": 2367771
+    },
+    {
+      "name_of_issuer": "QXO INC",
+      "title_of_class": "COM NEW",
+      "cusip": "82846H405",
+      "value_usd": 29758947,
+      "shares": 2545689
+    },
+    {
+      "name_of_issuer": "SIMON PPTY GROUP INC NEW",
+      "title_of_class": "COM",
+      "cusip": "828806109",
+      "value_usd": 199589168,
+      "shares": 994168
+    },
+    {
+      "name_of_issuer": "SKYWORKS SOLUTIONS INC",
+      "title_of_class": "COM",
+      "cusip": "83088M102",
+      "value_usd": 710741240,
+      "shares": 8314708
+    },
+    {
+      "name_of_issuer": "SNOWFLAKE INC",
+      "title_of_class": "COM SHS",
+      "cusip": "833445109",
+      "value_usd": 27432373,
+      "shares": 80788
+    },
+    {
+      "name_of_issuer": "SOUTHERN COPPER CORP",
+      "title_of_class": "COM",
+      "cusip": "84265V105",
+      "value_usd": 141236229,
+      "shares": 696981
+    },
+    {
+      "name_of_issuer": "SOUTHSTATE BK CORP",
+      "title_of_class": "COM",
+      "cusip": "84472E102",
+      "value_usd": 46338709,
+      "shares": 465435
+    },
+    {
+      "name_of_issuer": "SPACE EXPLORATION TECHN CORP",
+      "title_of_class": "CLASS A COM STK",
+      "cusip": "84615Q103",
+      "value_usd": 2809283445,
+      "shares": 18622040
+    },
+    {
+      "name_of_issuer": "SPROUTS FMRS MKT INC",
+      "title_of_class": "COM",
+      "cusip": "85208M102",
+      "value_usd": 46110264,
+      "shares": 694955
+    },
+    {
+      "name_of_issuer": "STANDEX INTL CORP",
+      "title_of_class": "COM",
+      "cusip": "854231107",
+      "value_usd": 85834227,
+      "shares": 314342
+    },
+    {
+      "name_of_issuer": "STANLEY BLACK & DECKER INC",
+      "title_of_class": "COM",
+      "cusip": "854502101",
+      "value_usd": 1166405222,
+      "shares": 13166306
+    },
+    {
+      "name_of_issuer": "STARBUCKS CORP",
+      "title_of_class": "COM",
+      "cusip": "855244109",
+      "value_usd": 9370288618,
+      "shares": 99723629
+    },
+    {
+      "name_of_issuer": "STEEL DYNAMICS INC",
+      "title_of_class": "COM",
+      "cusip": "858119100",
+      "value_usd": 808595277,
+      "shares": 3648731
+    },
+    {
+      "name_of_issuer": "STEPSTONE GROUP INC",
+      "title_of_class": "COM CL A",
+      "cusip": "85914M107",
+      "value_usd": 62418227,
+      "shares": 1438208
+    },
+    {
+      "name_of_issuer": "STIFEL FINL CORP",
+      "title_of_class": "COM",
+      "cusip": "860630102",
+      "value_usd": 246787131,
+      "shares": 3523517
+    },
+    {
+      "name_of_issuer": "STRYKER CORPORATION",
+      "title_of_class": "COM",
+      "cusip": "863667101",
+      "value_usd": 446561697,
+      "shares": 1621561
+    },
+    {
+      "name_of_issuer": "SYNOPSYS INC",
+      "title_of_class": "COM",
+      "cusip": "871607107",
+      "value_usd": 765592833,
+      "shares": 1760400
+    },
+    {
+      "name_of_issuer": "SYSCO CORP",
+      "title_of_class": "COM",
+      "cusip": "871829107",
+      "value_usd": 408928655,
+      "shares": 5245365
+    },
+    {
+      "name_of_issuer": "TJX COS INC NEW",
+      "title_of_class": "COM",
+      "cusip": "872540109",
+      "value_usd": 543887096,
+      "shares": 4110608
+    },
+    {
+      "name_of_issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "874039100",
+      "value_usd": 4983598893,
+      "shares": 10924184
+    },
+    {
+      "name_of_issuer": "TAKEDA PHARMACEUTICAL CO LTD",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "874060205",
+      "value_usd": 490269122,
+      "shares": 26952673
+    },
+    {
+      "name_of_issuer": "TALEN ENERGY CORP",
+      "title_of_class": "COM",
+      "cusip": "87422Q109",
+      "value_usd": 96015529,
+      "shares": 307063
+    },
+    {
+      "name_of_issuer": "TC ENERGY CORP",
+      "title_of_class": "COM",
+      "cusip": "87807B107",
+      "value_usd": 2248935603,
+      "shares": 38866901
+    },
+    {
+      "name_of_issuer": "TERADYNE INC",
+      "title_of_class": "COM",
+      "cusip": "880770102",
+      "value_usd": 90596840,
+      "shares": 225978
+    },
+    {
+      "name_of_issuer": "TEREX CORP NEW",
+      "title_of_class": "COM",
+      "cusip": "880779103",
+      "value_usd": 53962235,
+      "shares": 1025898
+    },
+    {
+      "name_of_issuer": "TESLA INC",
+      "title_of_class": "COM",
+      "cusip": "88160R101",
+      "value_usd": 2173665444,
+      "shares": 6126316
+    },
+    {
+      "name_of_issuer": "TETRA TECH INC NEW",
+      "title_of_class": "COM",
+      "cusip": "88162G103",
+      "value_usd": 1487330,
+      "shares": 45139
+    },
+    {
+      "name_of_issuer": "TEXAS INSTRS INC",
+      "title_of_class": "COM",
+      "cusip": "882508104",
+      "value_usd": 1468065144,
+      "shares": 5241395
+    },
+    {
+      "name_of_issuer": "THERMO FISHER SCIENTIFIC INC",
+      "title_of_class": "COM",
+      "cusip": "883556102",
+      "value_usd": 2827348657,
+      "shares": 4188289
+    },
+    {
+      "name_of_issuer": "THOR INDS INC",
+      "title_of_class": "COM",
+      "cusip": "885160101",
+      "value_usd": 83089157,
+      "shares": 1202448
+    },
+    {
+      "name_of_issuer": "TORONTO DOMINION BK ONT",
+      "title_of_class": "COM NEW",
+      "cusip": "891160509",
+      "value_usd": 43870507,
+      "shares": 373119
+    },
+    {
+      "name_of_issuer": "TRACTOR SUPPLY CO",
+      "title_of_class": "COM",
+      "cusip": "892356106",
+      "value_usd": 997576245,
+      "shares": 31881557
+    },
+    {
+      "name_of_issuer": "TRANSDIGM GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "893641100",
+      "value_usd": 1747420377,
+      "shares": 1613835
+    },
+    {
+      "name_of_issuer": "TRIMBLE INC",
+      "title_of_class": "COM",
+      "cusip": "896239100",
+      "value_usd": 51275301,
+      "shares": 897834
+    },
+    {
+      "name_of_issuer": "TRUIST FINL CORP",
+      "title_of_class": "COM",
+      "cusip": "89832Q109",
+      "value_usd": 473689617,
+      "shares": 10230845
+    },
+    {
+      "name_of_issuer": "TWIST BIOSCIENCE CORP",
+      "title_of_class": "COM",
+      "cusip": "90184D100",
+      "value_usd": 64633756,
+      "shares": 334474
+    },
+    {
+      "name_of_issuer": "UDR INC",
+      "title_of_class": "COM",
+      "cusip": "902653104",
+      "value_usd": 903756582,
+      "shares": 26937542
+    },
+    {
+      "name_of_issuer": "US BANCORP",
+      "title_of_class": "COM NEW",
+      "cusip": "902973304",
+      "value_usd": 528169885,
+      "shares": 9144215
+    },
+    {
+      "name_of_issuer": "UMH PPTYS INC",
+      "title_of_class": "COM",
+      "cusip": "903002103",
+      "value_usd": 73672876,
+      "shares": 4783953
+    },
+    {
+      "name_of_issuer": "UBER TECHNOLOGIES INC",
+      "title_of_class": "COM",
+      "cusip": "90353T100",
+      "value_usd": 9126127428,
+      "shares": 133206807
+    },
+    {
+      "name_of_issuer": "UBER TECHNOLOGIES INC",
+      "title_of_class": "NOTE         5/1",
+      "cusip": "90353TAS9",
+      "value_usd": 72786210,
+      "shares": 70000000
+    },
+    {
+      "name_of_issuer": "UL SOLUTIONS INC",
+      "title_of_class": "CLASS A COM SHS",
+      "cusip": "903731107",
+      "value_usd": 201332794,
+      "shares": 3068240
+    },
+    {
+      "name_of_issuer": "UNION PAC CORP",
+      "title_of_class": "COM",
+      "cusip": "907818108",
+      "value_usd": 4407205025,
+      "shares": 16195184
+    },
+    {
+      "name_of_issuer": "UNITED AIRLS HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "910047109",
+      "value_usd": 569830673,
+      "shares": 5135918
+    },
+    {
+      "name_of_issuer": "UNITED RENTALS INC",
+      "title_of_class": "COM",
+      "cusip": "911363109",
+      "value_usd": 1741014547,
+      "shares": 1739584
+    },
+    {
+      "name_of_issuer": "UNITEDHEALTH GROUP INC",
+      "title_of_class": "COM",
+      "cusip": "91324P102",
+      "value_usd": 3170024243,
+      "shares": 8634268
+    },
+    {
+      "name_of_issuer": "UNITY SOFTWARE INC",
+      "title_of_class": "COM",
+      "cusip": "91332U101",
+      "value_usd": 107452640,
+      "shares": 2625279
+    },
+    {
+      "name_of_issuer": "VSE CORP",
+      "title_of_class": "COM",
+      "cusip": "918284100",
+      "value_usd": 89706161,
+      "shares": 544664
+    },
+    {
+      "name_of_issuer": "VALE S A",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "91912E105",
+      "value_usd": 341264452,
+      "shares": 25448505
+    },
+    {
+      "name_of_issuer": "VANECK ETF TRUST",
+      "title_of_class": "SEMICONDUCTR ETF",
+      "cusip": "92189F676",
+      "value_usd": 615565,
+      "shares": 1015
+    },
+    {
+      "name_of_issuer": "VANGUARD WORLD FD",
+      "title_of_class": "INDUSTRIAL ETF",
+      "cusip": "92204A603",
+      "value_usd": 1834328,
+      "shares": 5659
+    },
+    {
+      "name_of_issuer": "VANGUARD WORLD FD",
+      "title_of_class": "COMM SRVC ETF",
+      "cusip": "92204A884",
+      "value_usd": 417179,
+      "shares": 2180
+    },
+    {
+      "name_of_issuer": "VAXCYTE INC",
+      "title_of_class": "COM",
+      "cusip": "92243G108",
+      "value_usd": 47545811,
+      "shares": 835603
+    },
+    {
+      "name_of_issuer": "VERIZON COMMUNICATIONS INC",
+      "title_of_class": "COM",
+      "cusip": "92343V104",
+      "value_usd": 410846398,
+      "shares": 8956756
+    },
+    {
+      "name_of_issuer": "VERSANT MEDIA GROUP INC",
+      "title_of_class": "COM CL A",
+      "cusip": "925283103",
+      "value_usd": 10187968,
+      "shares": 321387
+    },
+    {
+      "name_of_issuer": "VERTEX PHARMACEUTICALS INC",
+      "title_of_class": "COM",
+      "cusip": "92532F100",
+      "value_usd": 9313657644,
+      "shares": 17814302
+    },
+    {
+      "name_of_issuer": "VICI PPTYS INC",
+      "title_of_class": "COM",
+      "cusip": "925652109",
+      "value_usd": 166272411,
+      "shares": 7238677
+    },
+    {
+      "name_of_issuer": "VISA INC",
+      "title_of_class": "COM CL A",
+      "cusip": "92826C839",
+      "value_usd": 1516795801,
+      "shares": 4219764
+    },
+    {
+      "name_of_issuer": "VISTA ENERGY S.A.B. DE C.V.",
+      "title_of_class": "SPONSORED ADS",
+      "cusip": "92837L109",
+      "value_usd": 300795790,
+      "shares": 4602843
+    },
+    {
+      "name_of_issuer": "WATERBRIDGE INFRASTRUCTURE L",
+      "title_of_class": "CL A SHS REPSTG",
+      "cusip": "940923105",
+      "value_usd": 42047021,
+      "shares": 1495271
+    },
+    {
+      "name_of_issuer": "WASTE CONNECTIONS INC",
+      "title_of_class": "COM",
+      "cusip": "94106B101",
+      "value_usd": 18273995,
+      "shares": 117591
+    },
+    {
+      "name_of_issuer": "WASTE MGMT INC DEL",
+      "title_of_class": "COM",
+      "cusip": "94106L109",
+      "value_usd": 2255748694,
+      "shares": 11061782
+    },
+    {
+      "name_of_issuer": "WATERS CORP",
+      "title_of_class": "COM",
+      "cusip": "941848103",
+      "value_usd": 283484761,
+      "shares": 645178
+    },
+    {
+      "name_of_issuer": "WATSCO INC",
+      "title_of_class": "COM",
+      "cusip": "942622200",
+      "value_usd": 584219887,
+      "shares": 1930099
+    },
+    {
+      "name_of_issuer": "WELLS FARGO & CO",
+      "title_of_class": "COM",
+      "cusip": "949746101",
+      "value_usd": 4726603059,
+      "shares": 59045489
+    },
+    {
+      "name_of_issuer": "WELLTOWER INC",
+      "title_of_class": "COM",
+      "cusip": "95040Q104",
+      "value_usd": 1669204633,
+      "shares": 7249146
+    },
+    {
+      "name_of_issuer": "WESCO INTL INC",
+      "title_of_class": "COM",
+      "cusip": "95082P105",
+      "value_usd": 93603794,
+      "shares": 260307
+    },
+    {
+      "name_of_issuer": "WEST PHARMACEUTICAL SVSC INC",
+      "title_of_class": "COM",
+      "cusip": "955306105",
+      "value_usd": 227241770,
+      "shares": 612908
+    },
+    {
+      "name_of_issuer": "WESTERN DIGITAL CORP",
+      "title_of_class": "COM",
+      "cusip": "958102105",
+      "value_usd": 1512633872,
+      "shares": 3328438
+    },
+    {
+      "name_of_issuer": "WESTERN UN CO",
+      "title_of_class": "COM",
+      "cusip": "959802109",
+      "value_usd": 43310897,
+      "shares": 7340830
+    },
+    {
+      "name_of_issuer": "WHEATON PRECIOUS METALS CORP",
+      "title_of_class": "COM",
+      "cusip": "962879102",
+      "value_usd": 127955583,
+      "shares": 957145
+    },
+    {
+      "name_of_issuer": "WOLFSPEED INC",
+      "title_of_class": "NOTE  2.500% 6/1",
+      "cusip": "977852AP7",
+      "value_usd": 20384783,
+      "shares": 8536000
+    },
+    {
+      "name_of_issuer": "WYNDHAM HOTELS & RESORTS INC",
+      "title_of_class": "COM",
+      "cusip": "98311A105",
+      "value_usd": 155957025,
+      "shares": 2170894
+    },
+    {
+      "name_of_issuer": "XPO INC",
+      "title_of_class": "COM",
+      "cusip": "983793100",
+      "value_usd": 1465711023,
+      "shares": 8328705
+    },
+    {
+      "name_of_issuer": "XCEL ENERGY INC",
+      "title_of_class": "COM",
+      "cusip": "98389B100",
+      "value_usd": 2259259940,
+      "shares": 32055334
+    },
+    {
+      "name_of_issuer": "YUM BRANDS INC",
+      "title_of_class": "COM",
+      "cusip": "988498101",
+      "value_usd": 168591909,
+      "shares": 1236555
+    },
+    {
+      "name_of_issuer": "TOTALENERGIES SE",
+      "title_of_class": "ACT",
+      "cusip": "F92124100",
+      "value_usd": 998028,
+      "shares": 11642
+    },
+    {
+      "name_of_issuer": "ASTRAZENECA PLC",
+      "title_of_class": "ORD",
+      "cusip": "G0593M107",
+      "value_usd": 867473075,
+      "shares": 5332987
+    },
+    {
+      "name_of_issuer": "BBB FOODS INC",
+      "title_of_class": "CL A COM",
+      "cusip": "G0896C103",
+      "value_usd": 308629952,
+      "shares": 5863031
+    },
+    {
+      "name_of_issuer": "BIOHAVEN LTD",
+      "title_of_class": "COM",
+      "cusip": "G1110E107",
+      "value_usd": 16013926,
+      "shares": 1199545
+    },
+    {
+      "name_of_issuer": "ACCENTURE PLC IRELAND",
+      "title_of_class": "SHS CLASS A",
+      "cusip": "G1151C101",
+      "value_usd": 1283800876,
+      "shares": 7001204
+    },
+    {
+      "name_of_issuer": "CREDICORP LTD",
+      "title_of_class": "COM",
+      "cusip": "G2519Y108",
+      "value_usd": 89431275,
+      "shares": 235426
+    },
+    {
+      "name_of_issuer": "CREDO TECHNOLOGY GROUP HOLDI",
+      "title_of_class": "ORDINARY SHARES",
+      "cusip": "G25457105",
+      "value_usd": 955842516,
+      "shares": 4907041
+    },
+    {
+      "name_of_issuer": "CRH PLC",
+      "title_of_class": "ORD",
+      "cusip": "G25508105",
+      "value_usd": 90671712,
+      "shares": 1095060
+    },
+    {
+      "name_of_issuer": "DPC HOLDINGS PLC",
+      "title_of_class": "ORDINARY SHARES",
+      "cusip": "G2R11M108",
+      "value_usd": 34441900,
+      "shares": 815000
+    },
+    {
+      "name_of_issuer": "ESTABLISHMENT LABS HLDGS INC",
+      "title_of_class": "COM",
+      "cusip": "G31249108",
+      "value_usd": 15299091,
+      "shares": 238415
+    },
+    {
+      "name_of_issuer": "FABRINET",
+      "title_of_class": "SHS",
+      "cusip": "G3323L100",
+      "value_usd": 54271345,
+      "shares": 127917
+    },
+    {
+      "name_of_issuer": "FLUTTER ENTMT PLC",
+      "title_of_class": "SHS",
+      "cusip": "G3643J108",
+      "value_usd": 43547519,
+      "shares": 584223
+    },
+    {
+      "name_of_issuer": "FTAI AVIATION LTD",
+      "title_of_class": "SHS",
+      "cusip": "G3730V105",
+      "value_usd": 1140376627,
+      "shares": 6827321
+    },
+    {
+      "name_of_issuer": "JAMES HARDIE INDS PLC",
+      "title_of_class": "ORD SHS",
+      "cusip": "G4253H101",
+      "value_usd": 247022436,
+      "shares": 9759875
+    },
+    {
+      "name_of_issuer": "WEATHERFORD INTL PLC",
+      "title_of_class": "ORD SHS",
+      "cusip": "G48833118",
+      "value_usd": 214450837,
+      "shares": 2725608
+    },
+    {
+      "name_of_issuer": "LINDE PLC",
+      "title_of_class": "SHS",
+      "cusip": "G54950103",
+      "value_usd": 8407157138,
+      "shares": 17712480
+    },
+    {
+      "name_of_issuer": "MEDTRONIC PLC",
+      "title_of_class": "SHS",
+      "cusip": "G5960L103",
+      "value_usd": 1044914582,
+      "shares": 12109295
+    },
+    {
+      "name_of_issuer": "NU HLDGS LTD",
+      "title_of_class": "ORD SHS CL A",
+      "cusip": "G6683N103",
+      "value_usd": 2233733771,
+      "shares": 176449080
+    },
+    {
+      "name_of_issuer": "SEAGATE TECHNOLOGY HLDNGS PL",
+      "title_of_class": "ORD SHS",
+      "cusip": "G7997R103",
+      "value_usd": 5312752187,
+      "shares": 5760080
+    },
+    {
+      "name_of_issuer": "SIRIUSPOINT LTD",
+      "title_of_class": "COM",
+      "cusip": "G8192H106",
+      "value_usd": 37470421,
+      "shares": 1545172
+    },
+    {
+      "name_of_issuer": "SMURFIT WESTROCK PLC",
+      "title_of_class": "SHS",
+      "cusip": "G8267P108",
+      "value_usd": 1929689536,
+      "shares": 43757086
+    },
+    {
+      "name_of_issuer": "TECHNIPFMC PLC",
+      "title_of_class": "COM",
+      "cusip": "G87110105",
+      "value_usd": 181765670,
+      "shares": 2676173
+    },
+    {
+      "name_of_issuer": "TRANE TECHNOLOGIES PLC",
+      "title_of_class": "SHS",
+      "cusip": "G8994E103",
+      "value_usd": 610796810,
+      "shares": 1351325
+    },
+    {
+      "name_of_issuer": "VIKING HOLDINGS LTD",
+      "title_of_class": "ORD SHS",
+      "cusip": "G93A5A101",
+      "value_usd": 1601059562,
+      "shares": 20439594
+    },
+    {
+      "name_of_issuer": "CHUBB LIMITED",
+      "title_of_class": "COM",
+      "cusip": "H1467J104",
+      "value_usd": 971816683,
+      "shares": 2987864
+    },
+    {
+      "name_of_issuer": "ASML HLDG NV",
+      "title_of_class": "N Y REGISTRY SHS",
+      "cusip": "N07059210",
+      "value_usd": 282867710,
+      "shares": 156089
+    },
+    {
+      "name_of_issuer": "FERRARI N V",
+      "title_of_class": "COM",
+      "cusip": "N3167Y103",
+      "value_usd": 101987485,
+      "shares": 259986
+    },
+    {
+      "name_of_issuer": "JBS N.V.",
+      "title_of_class": "CL A SHS",
+      "cusip": "N4732M103",
+      "value_usd": 26369568,
+      "shares": 2335657
+    },
+    {
+      "name_of_issuer": "INNIO NV",
+      "title_of_class": "ORDINARY SHARES",
+      "cusip": "N52A8C105",
+      "value_usd": 50098538,
+      "shares": 2763295
+    },
+    {
+      "name_of_issuer": "LYONDELLBASELL INDUSTRIES NV",
+      "title_of_class": "SHS - A -",
+      "cusip": "N53745100",
+      "value_usd": 92622847,
+      "shares": 1611673
+    },
+    {
+      "name_of_issuer": "COPA HOLDINGS SA",
+      "title_of_class": "CL A",
+      "cusip": "P31076105",
+      "value_usd": 88124716,
+      "shares": 668371
+    },
+    {
+      "name_of_issuer": "IREN LIMITED",
+      "title_of_class": "ORDINARY SHARES",
+      "cusip": "Q4982L109",
+      "value_usd": 45359957,
+      "shares": 1109588
+    },
+    {
+      "name_of_issuer": "BENDING SPOONS SPA",
+      "title_of_class": "COM SHS",
+      "cusip": "T19377109",
+      "value_usd": 306549964,
+      "shares": 9200179
+    },
+    {
+      "name_of_issuer": "ROYAL CARIBBEAN GROUP",
+      "title_of_class": "COM",
+      "cusip": "V7780T103",
+      "value_usd": 4559062630,
+      "shares": 17148752
+    }
+  ]
+}
